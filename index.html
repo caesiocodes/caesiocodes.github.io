@@ -28,6 +28,15 @@ small{display:block;color:#5B5475;font-size:13px;margin-top:6px}
 @media(min-width:700px){ul{gap:36px 28px}}
 footer{color:#5B5475;font-size:13px;text-align:center;margin-top:36px}
 footer a{color:#6D28D9}
+.gated main{filter:blur(14px)}
+dialog{margin:auto;width:min(340px,calc(100vw - 40px));border:0;border-radius:24px;padding:28px 22px 20px;text-align:center;color:#1E1033;background:#fff;box-shadow:0 30px 80px rgba(30,16,51,.35)}
+dialog::backdrop{background:rgba(30,16,51,.45)}
+dialog img{border-radius:50%}
+dialog h2{font-size:23px;letter-spacing:-.02em;margin-top:12px}
+dialog p{color:#5B5475;margin-top:6px}
+dialog .b{margin-top:18px;padding:14px 6px}
+dialog button{font:inherit;font-weight:600;color:#5B5475;background:none;border:0;border-radius:12px;padding:12px;margin-top:6px;width:100%;cursor:pointer}
+dialog button:focus-visible{outline:3px solid #1E1033}
 </style>
 </head>
 <body>
@@ -39,5 +48,24 @@ footer a{color:#6D28D9}
 </ul>
 <footer><p>Har link app banane wale ke official page par jata hai. Ye apps maine nahi banaye.</p><p style="margin-top:8px"><a href="https://www.instagram.com/caesiocodes/">Instagram: @caesiocodes</a></p></footer>
 </main>
+<dialog id="gate" aria-labelledby="gt">
+<img src="cc.png" alt="" width="72" height="72">
+<h2 id="gt">Mujhe follow kiya?</h2>
+<p>Aise hi aur free apps milte rahenge. Follow karke wapas aao, links yahin milenge.</p>
+<a class="b" id="go" href="https://www.instagram.com/caesiocodes/" target="_blank" rel="noopener" autofocus>Instagram par follow karo</a>
+<button id="ok" type="button">Pehle se follow kiya hai</button>
+</dialog>
+<script>
+// Shown once per browser. Instagram gives no way to check a follow, so either button opens the links.
+(function(){
+  var d=document.getElementById("gate"),k="cc-gate",seen=false;
+  try{seen=localStorage.getItem(k)}catch(e){}
+  if(seen||!d.showModal)return;
+  document.body.classList.add("gated");d.showModal();
+  d.addEventListener("close",function(){document.body.classList.remove("gated");try{localStorage.setItem(k,"1")}catch(e){}});
+  document.getElementById("ok").onclick=function(){d.close()};
+  document.getElementById("go").onclick=function(){setTimeout(function(){d.close()},400)};
+})();
+</script>
 </body>
 </html>
