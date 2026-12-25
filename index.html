@@ -5,60 +5,160 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>caesiocodes: app links</title>
 <meta name="description" content="Links for the apps in caesiocodes reels.">
+<meta name="theme-color" content="#07050E">
 <meta property="og:title" content="caesiocodes: app links">
 <meta property="og:image" content="https://caesiocodes.github.io/cc.png">
 <link rel="icon" href="cc.png">
 <style>
+:root{--bg:#07050E;--card:#110C1F;--line:#3A2A63;--tx:#fff;--mu:#B9B2CC;--pr:#7C22F5}
 *{box-sizing:border-box;margin:0}
-body{background:#F7F5FF;color:#1E1033;font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:32px 16px 48px}
-main{max-width:1040px;margin:0 auto}
-header{text-align:center;margin-bottom:28px}
-header img{border-radius:50%}
-h1{font-size:26px;letter-spacing:-.02em;margin-top:10px}
-header p{color:#5B5475;margin-top:4px}
-ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:28px 14px}
-li{width:calc(50% - 7px);max-width:236px;text-align:center}
-.v{display:block;position:relative;border-radius:18px;overflow:hidden;border:1px solid #DDD3F8;background:#fff}
-.v img{display:block;width:100%;height:auto}
-.p{position:absolute;right:10px;bottom:10px;width:40px;height:40px;border-radius:50%;background:rgba(30,16,51,.78);display:grid;place-items:center}
-.b{display:block;margin-top:10px;background:#7C3AED;color:#fff;font-weight:700;text-decoration:none;border-radius:12px;padding:12px 6px}
-.b:hover{background:#6D28D9}
-a:focus-visible{outline:3px solid #1E1033;outline-offset:2px}
-small{display:block;color:#5B5475;font-size:13px;margin-top:6px}
-@media(min-width:700px){ul{gap:36px 28px}}
-footer{color:#5B5475;font-size:13px;text-align:center;margin-top:36px}
-footer a{color:#6D28D9}
+html{background:var(--bg);color-scheme:dark}
+body{color:var(--tx);font:16px/1.4 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;padding:14px 16px 40px;min-height:100vh;overflow-x:hidden;position:relative}
+.bg{position:fixed;inset:0;z-index:-1;pointer-events:none;
+ background:radial-gradient(46vw 30vh at 12% 12%,rgba(96,28,200,.42),transparent 70%),radial-gradient(36vw 50vh at 100% 42%,rgba(98,30,205,.38),transparent 70%),radial-gradient(34vw 34vh at 0% 88%,rgba(60,18,140,.42),transparent 70%),radial-gradient(40vw 30vh at 78% 8%,rgba(50,18,110,.35),transparent 70%)}
+.bg svg{position:absolute;inset:0;width:100%;height:100%}
+main{max-width:1088px;margin:0 auto}
+a{color:inherit;text-decoration:none}
+svg{fill:currentColor;display:block}
+.ln{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:3px solid #C9A6FF;outline-offset:3px}
+header{text-align:center}
+.me{border-radius:50%;border:4px solid var(--pr);box-shadow:0 0 28px rgba(124,34,245,.65);display:block;margin:0 auto}
+h1{font-size:40px;line-height:1.15;letter-spacing:-.02em;margin-top:10px;display:flex;justify-content:center;align-items:center;gap:12px}
+h1 svg{width:32px;height:32px;color:var(--pr)}
+.t1{color:var(--mu);font-size:18px;margin-top:2px}
+.t2{color:#DDD7EA;font-size:17px;margin-top:8px}
+.so{display:flex;justify-content:center;gap:28px;margin-top:16px}
+.so a{width:52px;height:52px;border-radius:14px;border:1px solid #332A4A;background:#16112A;display:grid;place-items:center;transition:.2s}
+.so svg{width:25px;height:25px}
+.so a:hover,.go:hover{border-color:#8B4DFF;background:#23183F}
+.tabs{display:flex;gap:4px;width:max-content;max-width:100%;margin:22px auto 0;padding:5px;border:1px solid var(--line);border-radius:99px;background:rgba(16,11,30,.8)}
+.tabs button{font-family:inherit;font-weight:600;font-size:17px;line-height:1;color:#CFC8DF;background:none;border:0;border-radius:99px;padding:14px 38px;display:flex;align-items:center;gap:10px;cursor:pointer;white-space:nowrap}
+.tabs svg{width:20px;height:20px}
+.tabs [aria-selected=true]{background:var(--pr);color:#fff;box-shadow:0 0 22px rgba(124,34,245,.6)}
+section{margin-top:26px}
+ul{list-style:none;padding:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cards li{background:var(--card);border:1px solid #54407F;border-radius:24px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 0 0 5px rgba(20,14,36,.9) inset;transition:.25s}
+.cards li:hover{border-color:#9A5BFF;box-shadow:0 0 34px rgba(124,34,245,.35);transform:translateY(-3px)}
+.art{display:block;position:relative}
+.art img{display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(#000 97.8%,transparent);mask-image:linear-gradient(#000 97.8%,transparent)}
+.rl{position:absolute;right:20px;top:20px;width:30px;height:30px;color:#EDE8F7}
+.get{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 20px 20px 26px;margin-top:auto}
+b{display:block;font-size:19px;line-height:1.3}
+small{display:block;color:#CBC4DA;font-size:14px;margin-top:2px}
+.go{flex:none;width:44px;height:44px;border-radius:12px;border:1px solid #54407F;background:#21183A;display:grid;place-items:center;transition:.2s}
+.go svg{width:22px;height:22px}
+a:hover>.go{background:var(--pr);border-color:var(--pr)}
+.more{margin-top:26px;border:1px solid var(--line);border-radius:20px;background:rgba(16,11,30,.85);padding:16px 24px;display:flex;align-items:center;gap:20px}
+.zap{flex:none;width:54px;height:54px;border-radius:50%;background:#2A1557;color:#F3D9FF;display:grid;place-items:center;box-shadow:0 0 18px rgba(124,34,245,.4)}
+.zap svg{width:28px;height:28px}
+.more div{flex:1}
+.cta{font-family:inherit;font-weight:600;font-size:17px;line-height:1;color:#fff;background:var(--pr);border:0;border-radius:99px;padding:16px 26px;display:flex;align-items:center;justify-content:center;gap:12px;cursor:pointer;white-space:nowrap;box-shadow:0 0 20px rgba(124,34,245,.45)}
+.cta:hover{background:#8E3BFF}.cta svg{width:20px;height:20px}
+.rows{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.row{display:flex;align-items:center;gap:16px;height:100%;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-radius:18px;transition:.2s}
+.row:hover{border-color:#9A5BFF}
+.row img{object-fit:contain;border-radius:14px;flex:none}.row span{flex:1;min-width:0}
+.by{color:#9A92B0;font-size:13px}
+.about{max-width:640px;margin-left:auto;margin-right:auto;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px}
+.about h2{font-size:24px;letter-spacing:-.01em}.about p{color:#D5CFE3;margin-top:12px}
+.about .cta{display:inline-flex;margin-top:20px}
+footer{color:#9A92B0;font-size:13px;text-align:center;margin-top:28px}
+[hidden]{display:none!important}
 .gated main{filter:blur(14px)}
-dialog{margin:auto;width:min(340px,calc(100vw - 40px));border:0;border-radius:24px;padding:28px 22px 20px;text-align:center;color:#1E1033;background:#fff;box-shadow:0 30px 80px rgba(30,16,51,.35)}
-dialog::backdrop{background:rgba(30,16,51,.45)}
-dialog img{border-radius:50%}
-dialog h2{font-size:23px;letter-spacing:-.02em;margin-top:12px}
-dialog p{color:#5B5475;margin-top:6px}
-dialog .b{margin-top:18px;padding:14px 6px}
-dialog button{font:inherit;font-weight:600;color:#5B5475;background:none;border:0;border-radius:12px;padding:12px;margin-top:6px;width:100%;cursor:pointer}
-dialog button:focus-visible{outline:3px solid #1E1033}
+dialog{margin:auto;width:min(350px,calc(100vw - 40px));border:1px solid #54407F;border-radius:24px;padding:28px 22px 18px;text-align:center;color:#fff;background:#130D24;box-shadow:0 0 70px rgba(124,34,245,.4)}
+dialog::backdrop{background:rgba(5,3,10,.6)}
+dialog h2{font-size:23px;margin-top:14px}
+dialog p{color:var(--mu);margin-top:6px}
+dialog .cta{margin-top:18px}
+dialog .no{font-family:inherit;font-weight:600;font-size:16px;color:var(--mu);background:none;border:0;border-radius:12px;padding:12px;margin-top:6px;width:100%;cursor:pointer}
+@media(max-width:760px){
+ body{padding:14px 12px 32px}
+ h1{font-size:32px}h1 svg{width:26px;height:26px}.t1{font-size:16px}.t2{font-size:15px}
+ .so{gap:18px}.tabs{width:100%}.tabs button{flex:1;justify-content:center;padding:13px 6px;font-size:14px;gap:6px}.tabs svg{width:17px;height:17px}
+ .cards{grid-template-columns:1fr 1fr;gap:12px}
+ .cards li{border-radius:18px}
+ .cards li:first-child:nth-last-child(odd){grid-column:span 2}
+ .get{padding:4px 12px 14px 14px;gap:8px}
+ .cards b{font-size:16px}.cards small{font-size:12.5px;line-height:1.3}
+ .rl{width:22px;height:22px;right:12px;top:12px}
+ .cards li:first-child:nth-last-child(odd) .rl{width:30px;height:30px;right:18px;top:18px}
+ .cards li:first-child:nth-last-child(odd) b{font-size:20px}.cards li:first-child:nth-last-child(odd) small{font-size:15px}
+ .cards li:first-child:nth-last-child(odd) .get{padding:4px 18px 18px 22px}
+ .rows{grid-template-columns:1fr}
+ .more{flex-wrap:wrap;padding:18px;gap:14px}.more .cta{width:100%}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.cards li:hover{transform:none}}
 </style>
 </head>
 <body>
+<div class="bg" aria-hidden="true"><svg viewBox="0 0 1672 941" preserveAspectRatio="none"><g fill="none" stroke="#7C3AED" stroke-width="1.6"><path opacity=".75" d="M388 0C330 70 270 96 190 136 120 170 88 196 56 226"/><path opacity=".8" d="M1672 196C1610 300 1560 380 1530 460 1512 510 1500 545 1488 580"/></g></svg></div>
 <main>
-<header><img src="cc.png" alt="" width="76" height="76"><h1>caesiocodes</h1><p>Reel dekho, neeche se app ka link kholo</p></header>
-<ul>
-<li id="tinycorder"><a class="v" href="https://www.instagram.com/caesiocodes/reel/DhYlcT5MTiL/" aria-label="Tinycorder reel Instagram par dekho"><img src="tinycorder.jpg" alt="Tinycorder reel cover" width="540" height="960"><span class="p" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span></a><a class="b" href="https://github.com/25Dark25/ObsLite/releases/latest">Tinycorder link</a><small>by 25Dark25</small></li>
-<li id="altersend"><a class="v" href="https://www.instagram.com/caesiocodes/reel/DhV96v5MfZN/" aria-label="AlterSend reel Instagram par dekho"><img src="altersend.jpg" alt="AlterSend reel cover" width="540" height="960"><span class="p" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span></a><a class="b" href="https://altersend.com/download">AlterSend link</a><small>by Denis Lupookov</small></li>
-<li id="rustyrelay"><a class="v" href="https://www.instagram.com/caesiocodes/reel/DhSQ-pLsrAX/" aria-label="RustyRelay reel Instagram par dekho"><img src="rustyrelay.jpg" alt="RustyRelay reel cover" width="540" height="960"><span class="p" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span></a><a class="b" href="https://github.com/Sujalx77/RustyRelay/releases/latest">RustyRelay link</a><small>by Sujal</small></li>
+<header>
+<img class="me" src="cc.png" alt="" width="96" height="96">
+<h1>caesiocodes <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 .8 2.700 2 3.300-.3 1.300 3.100 3 1.500-.500 3.300 1.400 3-2.400 2.400-.300 3.300-3.300.700-1.900 2.800L12 21.600l-3.300 1-1.900-2.800-3.300-.700-.300-3.300L.8 13.400l1.400-3-.500-3.300 3-1.500L6 2.500l3.300.300z"/><path d="m7.300 12 3.200 3.200 6-6.400" fill="none" stroke="#fff" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"/></svg></h1>
+<p class="t1">Tech &bull; Apps &bull; Productivity &bull; AI</p>
+<p class="t2">Reel dekho, neeche se app ka link kholo 🚀</p>
+<nav class="so" aria-label="Social"><a href="https://www.instagram.com/caesiocodes/" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a><a href="https://www.youtube.com/@caesiocodes" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a href="https://github.com/caesiocodes" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></nav>
+</header>
+<div class="tabs" role="tablist" aria-label="Page sections">
+<button role="tab" id="t-reels" aria-controls="reels" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.500v17a1 1 0 0 0 1.500.900l14-8.500a1 1 0 0 0 0-1.800l-14-8.500A1 1 0 0 0 6 3.500z"/></svg>Latest Reels</button>
+<button role="tab" id="t-apps" aria-controls="apps" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z"/></svg>All Apps</button>
+<button role="tab" id="t-about" aria-controls="about" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zM3 21a9 7 0 0 1 18 0v1H3z"/></svg>About</button>
+</div>
+<section id="reels" role="tabpanel" aria-labelledby="t-reels">
+<ul class="cards">
+<li><a class="art" href="https://www.instagram.com/caesiocodes/reel/DhYlcT5MTiL/" aria-label="Tinycorder reel dekho"><img src="tinycorder-card.jpg" alt="" width="720" height="847"><span class="rl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h18v8.5A3.5 3.5 0 0 1 17.5 21h-11A3.500 3.500 0 0 1 3 17.5zM10 11.500v6l5-3zM6.200 3 9 7.800H3V6.500A3.500 3.500 0 0 1 6.200 3zM8.500 3h4.300l2.800 4.800h-4.300zM15.100 3h2.400A3.500 3.500 0 0 1 21 6.500v1.300h-3.100z"/></svg></span></a><a class="get" href="https://github.com/25Dark25/ObsLite/releases/latest" aria-label="Tinycorder ka link kholo"><span><b>Tinycorder</b><small>Lightweight screen recorder</small></span><i class="go"><svg class="ln" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg></i></a></li>
+<li><a class="art" href="https://www.instagram.com/caesiocodes/reel/DhV96v5MfZN/" aria-label="AlterSend reel dekho"><img src="altersend-card.jpg" alt="" width="720" height="847"><span class="rl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h18v8.5A3.5 3.5 0 0 1 17.5 21h-11A3.500 3.500 0 0 1 3 17.5zM10 11.500v6l5-3zM6.200 3 9 7.800H3V6.500A3.500 3.500 0 0 1 6.200 3zM8.500 3h4.300l2.800 4.800h-4.300zM15.100 3h2.400A3.500 3.500 0 0 1 21 6.500v1.300h-3.100z"/></svg></span></a><a class="get" href="https://altersend.com/download" aria-label="AlterSend ka link kholo"><span><b>AlterSend</b><small>Send large files easily</small></span><i class="go"><svg class="ln" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg></i></a></li>
+<li><a class="art" href="https://www.instagram.com/caesiocodes/reel/DhSQ-pLsrAX/" aria-label="RustyRelay reel dekho"><img src="rustyrelay-card.jpg" alt="" width="720" height="847"><span class="rl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h18v8.5A3.5 3.5 0 0 1 17.5 21h-11A3.500 3.500 0 0 1 3 17.5zM10 11.500v6l5-3zM6.200 3 9 7.800H3V6.500A3.500 3.500 0 0 1 6.200 3zM8.500 3h4.300l2.800 4.800h-4.300zM15.100 3h2.400A3.500 3.500 0 0 1 21 6.500v1.300h-3.100z"/></svg></span></a><a class="get" href="https://github.com/Sujalx77/RustyRelay/releases/latest" aria-label="RustyRelay ka link kholo"><span><b>RustyRelay</b><small>Turn your phone into a mic or speaker</small></span><i class="go"><svg class="ln" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg></i></a></li>
 </ul>
-<footer><p>Har link app banane wale ke official page par jata hai. Ye apps maine nahi banaye.</p><p style="margin-top:8px"><a href="https://www.instagram.com/caesiocodes/">Instagram: @caesiocodes</a></p></footer>
+<div class="more"><span class="zap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 1 4 14h6.500L9 23l11-13.500h-7z"/></svg></span><div><b>Explore all the apps</b><small>Screen recording, file sharing, audio tools and more.</small></div><button class="cta" id="all" type="button">View All Apps <svg class="ln" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button></div>
+</section>
+<section id="apps" role="tabpanel" aria-labelledby="t-apps">
+<ul class="rows">
+<li><a class="row" href="https://github.com/25Dark25/ObsLite/releases/latest"><img src="tinycorder-icon.png" alt="" width="56" height="56" loading="lazy"><span><b>Tinycorder</b><small>Lightweight screen recorder</small><small class="by">Windows, Linux &middot; by 25Dark25</small></span><i class="go"><svg class="ln" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg></i></a></li>
+<li><a class="row" href="https://altersend.com/download"><img src="altersend-icon.png" alt="" width="56" height="56" loading="lazy"><span><b>AlterSend</b><small>Send large files easily</small><small class="by">Windows, Mac, Linux, Android, iPhone &middot; by Denis Lupookov</small></span><i class="go"><svg class="ln" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg></i></a></li>
+<li><a class="row" href="https://github.com/Sujalx77/RustyRelay/releases/latest"><img src="rustyrelay-icon.png" alt="" width="56" height="56" loading="lazy"><span><b>RustyRelay</b><small>Turn your phone into a mic or speaker</small><small class="by">Windows, Android &middot; by Sujal</small></span><i class="go"><svg class="ln" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg></i></a></li>
+</ul>
+</section>
+<section id="about" role="tabpanel" aria-labelledby="t-about">
+<div class="about"><h2>caesiocodes kya hai?</h2>
+<p>Free apps, AI tools aur tech tricks, chhoti Hinglish reels mein.</p>
+<p>Ye apps maine nahi banaye. Har link app banane wale ke official page par jata hai, aur unka naam saath mein likha hai.</p>
+<p>Koi bhi app install karne se pehle uska page padh lo.</p>
+<a class="cta" href="https://www.instagram.com/caesiocodes/">Instagram par follow karo <svg class="ln" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></div>
+</section>
+<footer>Har link app banane wale ke official page par jata hai. Ye apps maine nahi banaye.</footer>
 </main>
 <dialog id="gate" aria-labelledby="gt">
-<img src="cc.png" alt="" width="72" height="72">
+<img class="me" src="cc.png" alt="" width="76" height="76">
 <h2 id="gt">Mujhe follow kiya?</h2>
 <p>Aise hi aur free apps milte rahenge. Follow karke wapas aao, links yahin milenge.</p>
-<a class="b" id="go" href="https://www.instagram.com/caesiocodes/" target="_blank" rel="noopener" autofocus>Instagram par follow karo</a>
-<button id="ok" type="button">Pehle se follow kiya hai</button>
+<a class="cta" id="go" href="https://www.instagram.com/caesiocodes/" target="_blank" rel="noopener" autofocus>Instagram par follow karo</a>
+<button class="no" id="ok" type="button">Pehle se follow kiya hai</button>
 </dialog>
 <script>
-// Shown once per browser. Instagram gives no way to check a follow, so either button opens the links.
 (function(){
+  var tabs=[].slice.call(document.querySelectorAll("[role=tab]"));
+  function show(id,focus){
+    tabs.forEach(function(t){
+      var on=t.getAttribute("aria-controls")===id;
+      t.setAttribute("aria-selected",on);t.tabIndex=on?0:-1;
+      document.getElementById(t.getAttribute("aria-controls")).hidden=!on;
+      if(on&&focus)t.focus();
+    });
+  }
+  tabs.forEach(function(t,i){
+    t.onclick=function(){show(t.getAttribute("aria-controls"))};
+    t.onkeydown=function(ev){
+      var d=ev.key==="ArrowRight"?1:ev.key==="ArrowLeft"?-1:0;
+      if(d)show(tabs[(i+d+tabs.length)%tabs.length].getAttribute("aria-controls"),true);
+    };
+  });
+  document.getElementById("all").onclick=function(){show("apps",true);document.querySelector(".tabs").scrollIntoView({block:"start"})};
+  show("reels");
+  // Shown once per browser. Instagram gives no way to check a follow, so either button opens the links.
   var d=document.getElementById("gate"),k="cc-gate",seen=false;
   try{seen=localStorage.getItem(k)}catch(e){}
   if(seen||!d.showModal)return;
